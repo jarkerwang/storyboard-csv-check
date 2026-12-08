@@ -1,0 +1,5 @@
+﻿镜号,素材路径,时长,备注
+S01,assets/sample.srt,0.5,有效示例（时长下限）
+S01,assets/sample.srt,3,重复镜号
+S02,assets/missing.mp4,4,缺失素材
+S03,assets/sample.srt,45,超过默认时长上限
